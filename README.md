@@ -1,7 +1,5 @@
 
 
-# My Resume
+[harsh-8.pdf](https://github.com/user-attachments/files/35594417/harsh-8.pdf)
 
-[![Resume preview](./resume-preview.png)](./harsh-8.pdf)
-
-[📄 Download the PDF resume](./harsh-8.pdf)
+<img src="https://github.com/user-attachments/files/35594417/harsh-8.pdf">
